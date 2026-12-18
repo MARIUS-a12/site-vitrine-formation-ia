@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4F0E7">
+  <meta name="description" content="Découvrez la page de la cuisine européenne d’Appetit resto à Abidjan-Cocody.">
+  <title>Cuisine européenne | Appetit resto</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Appetit resto, accueil">
+      Appetit <span>resto</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="mets-africains.html">Cuisine africaine</a>
+      <a href="mets-europeens.html" aria-current="page">Cuisine européenne</a>
+      <a href="mets-asiatiques.html">Cuisine asiatique</a>
+      <a class="nav-contact" href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="cuisine-page-banner" aria-labelledby="page-title">
+      <div class="section-wrap">
+        <p class="section-kicker">Appetit resto · Abidjan · Cocody</p>
+        <h1 id="page-title">Cuisine<br><em>européenne.</em></h1>
+        <p class="cuisine-page-intro">La page dédiée aux mets européens d’Appetit resto.</p>
+      </div>
+    </section>
+
+    <section class="cuisine-page-content section-wrap" aria-label="Carte européenne">
+      <nav class="cuisine-switcher" aria-label="Choisir une cuisine">
+        <a href="mets-africains.html">Africaine</a>
+        <a href="mets-europeens.html" aria-current="page">Européenne</a>
+        <a href="mets-asiatiques.html">Asiatique</a>
+      </nav>
+      <div class="cuisine-menu">
+        <div class="cuisine-menu-header">
+          <div>
+            <p class="section-kicker">Catalogue européen</p>
+            <h2>La carte</h2>
+          </div>
+          <p class="cuisine-menu-count">5 mets</p>
+        </div>
+        <p class="cuisine-menu-note">Photos d’illustration, non contractuelles.</p>
+        <ul class="cuisine-menu-grid">
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/europeen-carbonara.jpg" alt="Assiette de pâtes à la carbonara." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Pâtes carbonara</h3><strong>7 000 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/europeen-lasagnes.jpg" alt="Part de lasagnes à la bolognaise." loading="lazy" decoding="async">
+            <small class="photo-credit">Photo : « Green Lasagna Bolognese », <a href="https://www.flickr.com/photos/51560758@N05/4949365991" target="_blank" rel="noopener noreferrer">lydiajoy1</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></small>
+            <div class="menu-dish-copy"><h3>Lasagnes à la bolognaise</h3><strong>7 500 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/europeen-poulet-roti.jpg" alt="Poulet rôti aux herbes et légumes." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Poulet rôti et pommes de terre</h3><strong>8 000 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/europeen-steak-frites.jpg" alt="Steak servi avec sa garniture." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Steak-frites</h3><strong>9 000 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/europeen-filet-poisson.jpg" alt="Filet de poisson accompagné de légumes et de riz." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Filet de poisson, légumes et riz</h3><strong>8 500 FCFA</strong></div>
+          </li>
+        </ul>
+        <a class="text-link text-link-dark" href="index.html#cuisines">Retour aux cuisines <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark wordmark-footer" href="index.html">Appetit <span>resto</span></a>
+    <p>Abidjan · Cocody</p>
+    <a class="back-to-top" href="#contenu">Retour en haut <span aria-hidden="true">↑</span></a>
+    <small>© <span id="year">2026</span> Appetit resto</small>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F4F0E7">
+  <meta name="description" content="Découvrez la page de la cuisine asiatique d’Appetit resto à Abidjan-Cocody.">
+  <title>Cuisine asiatique | Appetit resto</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="Appetit resto, accueil">
+      Appetit <span>resto</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="mets-africains.html">Cuisine africaine</a>
+      <a href="mets-europeens.html">Cuisine européenne</a>
+      <a href="mets-asiatiques.html" aria-current="page">Cuisine asiatique</a>
+      <a class="nav-contact" href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="cuisine-page-banner" aria-labelledby="page-title">
+      <div class="section-wrap">
+        <p class="section-kicker">Appetit resto · Abidjan · Cocody</p>
+        <h1 id="page-title">Cuisine<br><em>asiatique.</em></h1>
+        <p class="cuisine-page-intro">La page dédiée aux mets asiatiques d’Appetit resto.</p>
+      </div>
+    </section>
+
+    <section class="cuisine-page-content section-wrap" aria-label="Carte asiatique">
+      <nav class="cuisine-switcher" aria-label="Choisir une cuisine">
+        <a href="mets-africains.html">Africaine</a>
+        <a href="mets-europeens.html">Européenne</a>
+        <a href="mets-asiatiques.html" aria-current="page">Asiatique</a>
+      </nav>
+      <div class="cuisine-menu">
+        <div class="cuisine-menu-header">
+          <div>
+            <p class="section-kicker">Catalogue asiatique</p>
+            <h2>La carte</h2>
+          </div>
+          <p class="cuisine-menu-count">5 mets</p>
+        </div>
+        <p class="cuisine-menu-note">Photos d’illustration, non contractuelles.</p>
+        <ul class="cuisine-menu-grid">
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/asiatique-nems.jpg" alt="Nems dorés servis avec une sauce et une garniture." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Nems au poulet et sauce maison</h3><strong>5 000 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/asiatique-poulet-saute.jpg" alt="Poulet grillé avec riz et légumes sautés." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Poulet sauté aux légumes et riz</h3><strong>7 000 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/asiatique-nouilles-boeuf.jpg" alt="Nouilles sautées avec viande et légumes." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Nouilles sautées au bœuf</h3><strong>7 500 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/asiatique-poulet-curry.jpg" alt="Poulet au curry servi avec du riz." loading="lazy" decoding="async">
+            <div class="menu-dish-copy"><h3>Poulet au curry, lait de coco et riz</h3><strong>8 000 FCFA</strong></div>
+          </li>
+          <li class="menu-dish-card">
+            <img class="menu-dish-photo" src="assets/dishes/asiatique-riz-crevettes.jpg" alt="Riz sauté aux crevettes et légumes." loading="lazy" decoding="async">
+            <small class="photo-credit">Photo : « Mmm... shrimp fried rice », <a href="https://www.flickr.com/photos/7927684@N03/8354053447" target="_blank" rel="noopener noreferrer">jeffreyw</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></small>
+            <div class="menu-dish-copy"><h3>Riz sauté aux crevettes</h3><strong>8 500 FCFA</strong></div>
+          </li>
+        </ul>
+        <a class="text-link text-link-dark" href="index.html#cuisines">Retour aux cuisines <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark wordmark-footer" href="index.html">Appetit <span>resto</span></a>
+    <p>Abidjan · Cocody</p>
+    <a class="back-to-top" href="#contenu">Retour en haut <span aria-hidden="true">↑</span></a>
+    <small>© <span id="year">2026</span> Appetit resto</small>
+  </footer>
+</body>
+</html>
